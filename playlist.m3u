@@ -1,19 +1,20 @@
 #EXTM3U
 
-# Football
-#EXTINF:-1 tvg-name="FIFA Special 4K — DAZN" tvg-logo="https://d1sgwhnao7452x.cloudfront.net/dazn-og.jpg" group-title="⚽ FIFA Special",FIFA Special 4K — Stream 1
+#EXTINF:-1 tvg-name="FIFA Special 4K — DAZN" tvg-logo="https://d1sgwhnao7452x.cloudfront.net/dazn-og.jpg" group-title="Football",FIFA Special 4K — Stream 1
 https://1nyaler.streamhostingcdn.top/stream/94/index.m3u8
-#EXTINF:-1 tvg-name="FIFA Special 4K — WIN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC3EiwxKm4S7whSxEPwHSdWiuyaG7mzF065GAwkcexEt19ylZjd1wUUi4&s=10" group-title="⚽ FIFA Special 4K",FIFA Special 4K — Stream 2
+
+#EXTINF:-1 tvg-name="FIFA Special 4K — WIN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC3EiwxKm4S7whSxEPwHSdWiuyaG7mzF065GAwkcexEt19ylZjd1wUUi4&s=10" group-title="Football",FIFA Special 4K — Stream 2
 https://1nyaler.streamhostingcdn.top/stream/32/index.m3u8
-#EXTINF:-1 tvg-name="FIFA Special 4K — Bein Sports 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuG38RQKgcvMSATkeHqBKM-Xf6qNwS2geb7w&s" group-title="⚽ FIFA Special",FIFA Special 4K — Stream 3
+
+#EXTINF:-1 tvg-name="FIFA Special 4K — Bein Sports 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuG38RQKgcvMSATkeHqBKM-Xf6qNwS2geb7w&s" group-title="Football",FIFA Special 4K — Stream 3
 https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
 
-# Cricket
-#EXTINF:-1 tvg-logo="logo4.png", Star Sports 1 HD
+
+#EXTINF:-1 tvg-logo="logo4.png" group-title="Cricket",Star Sports 1 HD
 https://link4.m3u8
 
-#EXTINF:-1 tvg-logo="logo5.png", Willow TV
+#EXTINF:-1 tvg-logo="logo5.png" group-title="Cricket",Willow TV
 https://link5.m3u8
 
-#EXTINF:-1 tvg-logo="logo6.png", GTV Sports
+#EXTINF:-1 tvg-logo="logo6.png" group-title="Cricket",GTV Sports
 https://link6.m3u8
